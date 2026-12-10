@@ -301,6 +301,14 @@ org.codeaurora.ims
 org.codeaurora.internal
 qcom.fmradio
 
+# Unisoc adds
+com\.spreadtrum
+com\.spreadtrum\..*
+com\.unisoc
+com\.unisoc\..*
+vendor\.unisoc
+vendor\.unisoc\..*
+
 ###################################################
 # IFAA Manager used for Alipay and/or WeChat payment
 org\.ifaa\.android\.manager.*
